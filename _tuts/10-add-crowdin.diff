@@ -11,7 +11,7 @@ index ac9c422..2abfd46 100644
 +# CROWDIN_DSN=crowdin://PROJECT_ID:API_TOKEN@ORGANIZATION_DOMAIN.default
 +###< symfony/crowdin-translation-provider ###
 diff --git a/composer.json b/composer.json
-index 4d46d94..b7481a4 100644
+index de9599c..f92a384 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -15,6 +15,7 @@
@@ -23,15 +23,15 @@ index 4d46d94..b7481a4 100644
          "symfony/flex": "^2.5.1",
          "symfony/framework-bundle": "7.2.*",
 diff --git a/composer.lock b/composer.lock
-index 90b37e1..6ba7b4d 100644
+index e390466..8d5e176 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "39ebdf74cf71ef55ebeeff6f96092fd2",
-+    "content-hash": "b7c81b77d84e0257a48d1a33c0d34e2a",
+-    "content-hash": "8dad544c0f4cd1d8b62b2302248e829f",
++    "content-hash": "5578dd70e9af7d56c6127bb8d768a153",
      "packages": [
          {
              "name": "composer/semver",
