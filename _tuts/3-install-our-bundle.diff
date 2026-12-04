@@ -1,5 +1,5 @@
 diff --git a/composer.json b/composer.json
-index 771990b..16c6559 100644
+index a13dad7..82afe40 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -24,6 +24,7 @@
@@ -24,15 +24,15 @@ index 771990b..16c6559 100644
          "allow-plugins": {
              "php-http/discovery": true,
 diff --git a/composer.lock b/composer.lock
-index 47d20e4..596dfc8 100644
+index 44c356e..41869bc 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,7 +4,7 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "9d660bdb6b6dc25780f5f1dcc6d2961d",
-+    "content-hash": "08ef1e63f131fe3b7f5d56a72fd3cdd4",
+-    "content-hash": "5d118874cb1bdc584b588da7d32b6601",
++    "content-hash": "aa929aab8fe84340a972d2d9f51afaaa",
      "packages": [
          {
              "name": "composer/semver",
