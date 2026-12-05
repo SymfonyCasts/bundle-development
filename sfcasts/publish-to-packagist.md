@@ -70,7 +70,7 @@ cd test-my-bundle
 
 Require our bundle!
 
-```terminal
+```terminal skip-ci
 symfony composer require symfonycasts/object-translation-bundle
 ```
 
