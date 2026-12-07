@@ -51,7 +51,7 @@ como "más reciente".
 
 Esto debería haber activado el webhook de Packagist, así que vuelve a la página
 del paquete en Packagist, actualiza… y… ¡ahí está! Nuestra versión 1.0 ya está disponible
-y ahora se puede instalar con Composer.
+y ahora puede instalarse con Composer.
 
 ## Probando la versión
 
