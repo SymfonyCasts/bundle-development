@@ -47,7 +47,7 @@ versiones posteriores, generará una lista muy clara de los cambios.
 Solo voy a añadir una nota: «Versión inicial» y haré clic en «Publicar versión».
 
 ¡La versión 1.0 ya está lista! De vuelta en la página de nuestro repositorio, podemos ver la versión 1.0 en la lista
-como «más reciente».
+como "más reciente".
 
 Esto debería haber activado el webhook de Packagist, así que vuelve a la página
 del paquete en Packagist, actualiza… y… ¡ahí está! Nuestra versión 1.0 ya está disponible
